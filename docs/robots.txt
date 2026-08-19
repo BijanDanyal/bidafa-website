@@ -1,3 +1,87 @@
+# Every crawler below is allowed everywhere. Each named token was checked against
+# the vendor's own documentation on the date shown beside it.
+
+# OpenAI. Search: decides whether pages can be shown in ChatGPT search answers.
+# Documented at https://developers.openai.com/api/docs/bots, checked 2026-12-11
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI. Fetches a page when a ChatGPT user's request causes it to visit.
+# Documented at https://developers.openai.com/api/docs/bots, checked 2026-12-11
+User-agent: ChatGPT-User
+Allow: /
+
+# OpenAI. Content that may be used to train OpenAI foundation models.
+# Documented at https://developers.openai.com/api/docs/bots, checked 2026-12-11
+User-agent: GPTBot
+Allow: /
+
+# Anthropic. Search: improves search result quality for Claude users.
+# Documented at https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler, checked 2026-12-11
+User-agent: Claude-SearchBot
+Allow: /
+
+# Anthropic. Fetches a page on behalf of a Claude user.
+# Documented at https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler, checked 2026-12-11
+User-agent: Claude-User
+Allow: /
+
+# Anthropic. Content that could contribute to model training.
+# Documented at https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler, checked 2026-12-11
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity. Search indexing; Perplexity states it is not used for model training.
+# Documented at https://docs.perplexity.ai/guides/bots, checked 2026-12-11
+User-agent: PerplexityBot
+Allow: /
+
+# Perplexity. Fetches a page on behalf of a Perplexity user.
+# Documented at https://docs.perplexity.ai/guides/bots, checked 2026-12-11
+User-agent: Perplexity-User
+Allow: /
+
+# Google. Search indexing.
+# Documented at https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers, checked 2026-12-11
+User-agent: Googlebot
+Allow: /
+
+# Google. A control token, not a separate crawler, documented beside Google's common crawlers.
+# Documented at https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers, checked 2026-12-11
+User-agent: Google-Extended
+Allow: /
+
+# Apple. Search for Siri, Spotlight and Safari; Apple states it may also help train Apple models.
+# Documented at https://support.apple.com/en-us/119829, checked 2026-12-11
+User-agent: Applebot
+Allow: /
+
+# Apple. A training control token; Apple states it does not crawl.
+# Documented at https://support.apple.com/en-us/119829, checked 2026-12-11
+User-agent: Applebot-Extended
+Allow: /
+
+# Microsoft. Bing search indexing.
+# Documented at https://blogs.bing.com/webmaster/May-2012/To-crawl-or-not-to-crawl,-that-is-BingBot-s-questi/, checked 2026-12-11
+User-agent: bingbot
+Allow: /
+
+# DuckDuckGo. Fetches pages for AI assisted answers; DuckDuckGo states it is not used for training.
+# Documented at https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot, checked 2026-12-11
+User-agent: DuckAssistBot
+Allow: /
+
+# Meta. Improves AI search result quality.
+# Documented at https://developers.facebook.com/docs/sharing/webmasters/web-crawlers, checked 2026-12-11
+User-agent: Meta-WebIndexer
+Allow: /
+
+# Meta. Content for uses such as training AI models.
+# Documented at https://developers.facebook.com/docs/sharing/webmasters/web-crawlers, checked 2026-12-11
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Everything else.
 User-agent: *
 Allow: /
 

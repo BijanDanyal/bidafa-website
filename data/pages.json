@@ -1,5 +1,5 @@
 {
-  "_comment": "Page manifest. build.py renders one output file per entry, and sitemap.xml is generated from this list. Adding the future per-exam product pages means appending entries here (one per pack, data_file pointing at a generated json derived from that pack's website.json) plus one new template. No change to build.py is required for that, which is the whole point of the manifest. The privacy and support pages share templates/document.html, so a further policy page is an entry here plus a block in site.json and no new template at all.",
+  "_comment": "Page manifest. build.py renders one output file per entry, and sitemap.xml and llms.txt are generated from this list, with robots.txt from data/site.json. A page reads its content from EITHER data_key (a key inside site.json) OR data_file (a standalone json file under data/). Adding an exam is one new file under data/exams/ plus one entry here: no template change and no build.py change. 'products' lists the ids from site.json products whose MobileApplication markup the page carries; only pages that actually present the app list it. The privacy and support pages share templates/document.html, so a further policy page is an entry here plus a block in site.json and no new template at all.",
 
   "pages": [
     {
@@ -8,9 +8,51 @@
       "output": "index.html",
       "url_path": "/",
       "data_key": "home",
+      "products": ["part-107-drone-test"],
       "seo_title_key": "site.seo_title",
       "seo_description_key": "site.seo_description",
+      "llms_note": "Company overview, the apps BiDaFa Ltd publishes, and the index of exam reference pages.",
       "sitemap": { "changefreq": "monthly", "priority": "1.0" }
+    },
+    {
+      "id": "exam-faa-part-107",
+      "template": "exam.html",
+      "output": "exams/faa-part-107/index.html",
+      "url_path": "/exams/faa-part-107/",
+      "data_file": "exams/faa-part-107.json",
+      "kind": "exam",
+      "article": true,
+      "products": ["part-107-drone-test"],
+      "breadcrumb": "FAA Part 107 exam",
+      "seo_title_key": "data.seo_title",
+      "seo_description_key": "data.seo_description",
+      "llms_note": "Reference page for the FAA Part 107 knowledge test (UAG): question count, time limit, passing score, fee, topic weightings, operating limits, five worked sample questions, every figure cited to the FAA or the eCFR and dated, and the app BiDaFa publishes for it.",
+      "sitemap": { "changefreq": "monthly", "priority": "0.9" }
+    },
+    {
+      "id": "methodology",
+      "template": "methodology.html",
+      "output": "how-we-write-questions/index.html",
+      "url_path": "/how-we-write-questions/",
+      "data_key": "methodology",
+      "article": true,
+      "breadcrumb": "How we write questions",
+      "seo_title_key": "methodology.seo_title",
+      "seo_description_key": "methodology.seo_description",
+      "llms_note": "The editorial method: which documents questions are written from, how each question records its source passage, what is checked on every question and what is not, how counts are stated, and how to report an error.",
+      "sitemap": { "changefreq": "yearly", "priority": "0.7" }
+    },
+    {
+      "id": "changelog",
+      "template": "changelog.html",
+      "output": "changelog/index.html",
+      "url_path": "/changelog/",
+      "data_key": "changelog",
+      "breadcrumb": "Changelog",
+      "seo_title_key": "changelog.seo_title",
+      "seo_description_key": "changelog.seo_description",
+      "llms_note": "Dated changes to the site and the apps, newest first, with the evidence for each.",
+      "sitemap": { "changefreq": "monthly", "priority": "0.5" }
     },
     {
       "id": "privacy",
@@ -18,8 +60,10 @@
       "output": "privacy/index.html",
       "url_path": "/privacy/",
       "data_key": "privacy",
+      "breadcrumb": "Privacy policy",
       "seo_title_key": "privacy.seo_title",
       "seo_description_key": "privacy.seo_description",
+      "llms_note": "Privacy policy: the apps run offline with no accounts, analytics or third party SDKs and collect no personal data.",
       "sitemap": { "changefreq": "yearly", "priority": "0.5" }
     },
     {
@@ -28,8 +72,10 @@
       "output": "support/index.html",
       "url_path": "/support/",
       "data_key": "support",
+      "breadcrumb": "Support",
       "seo_title_key": "support.seo_title",
       "seo_description_key": "support.seo_description",
+      "llms_note": "Support: restoring a purchase, reporting a question you believe is wrong, and how to reach a person.",
       "sitemap": { "changefreq": "monthly", "priority": "0.6" }
     }
   ]

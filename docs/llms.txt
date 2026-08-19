@@ -1,0 +1,14 @@
+# BiDaFa Ltd
+
+> BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA Part 107 remote pilot knowledge test, is on the App Store. Free, sourced reference pages for the exams themselves.
+
+> Part 107 Drone Test: Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the exam you must pass for an FAA remote pilot certificate with a small UAS rating. App Store: https://apps.apple.com/us/app/part-107-drone-test/id6816318159
+
+## Pages
+
+- [BiDaFa Ltd](https://bidafaapp.com/): Company overview, the apps BiDaFa Ltd publishes, and the index of exam reference pages.
+- [FAA Part 107 exam](https://bidafaapp.com/exams/faa-part-107/): Reference page for the FAA Part 107 knowledge test (UAG): question count, time limit, passing score, fee, topic weightings, operating limits, five worked sample questions, every figure cited to the FAA or the eCFR and dated, and the app BiDaFa publishes for it.
+- [How we write questions](https://bidafaapp.com/how-we-write-questions/): The editorial method: which documents questions are written from, how each question records its source passage, what is checked on every question and what is not, how counts are stated, and how to report an error.
+- [Changelog](https://bidafaapp.com/changelog/): Dated changes to the site and the apps, newest first, with the evidence for each.
+- [Privacy policy](https://bidafaapp.com/privacy/): Privacy policy: the apps run offline with no accounts, analytics or third party SDKs and collect no personal data.
+- [Support](https://bidafaapp.com/support/): Support: restoring a purchase, reporting a question you believe is wrong, and how to reach a person.

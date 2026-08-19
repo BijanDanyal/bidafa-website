@@ -1,0 +1,29 @@
+{
+  "_comment": "Written by build.py. Each page's changed_on moves only when its rendered HTML changes, and feeds lastmod in sitemap.xml. Do not hand-edit.",
+  "pages": {
+    "/": {
+      "sha256": "d14a96622a14c9e4c9858b3a8da23c71ccc8f4c2bf0e1436075318c6a88140cf",
+      "changed_on": "2026-12-11"
+    },
+    "/exams/faa-part-107/": {
+      "sha256": "56a1ef0c16f01704175ea361fbd8d9dfcf12cd1bef5df8810f8d5dc232b9ad12",
+      "changed_on": "2026-12-11"
+    },
+    "/how-we-write-questions/": {
+      "sha256": "f8c8bd3fef7e0371b2eb7927a4598b217e828ac7e4e259ca71c6a7540412b0e0",
+      "changed_on": "2026-12-11"
+    },
+    "/changelog/": {
+      "sha256": "3621217dbe50936c5d18fd9694fce74ad5be6b1140e5e744bc3dc8f0660fc7f6",
+      "changed_on": "2026-12-11"
+    },
+    "/privacy/": {
+      "sha256": "2329c0c9f633f714bbf594fbd77b3a18a38a401e277cedb9077595b3cf85a667",
+      "changed_on": "2026-12-11"
+    },
+    "/support/": {
+      "sha256": "4939b718b5d4deabaf25dc5aed7d3bb74eb400164275bacc890c7f889f837721",
+      "changed_on": "2026-12-11"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{#
+  Changelog. Structure only: every entry lives in site.json under "changelog.entries",
+  newest first, and gate_changelog in build.py refuses a future date, an entry out of
+  order or an entry with no evidence. A dated, evidenced list of changes is a freshness
+  signal with something behind it, which is the only kind worth publishing.
+#}
+{% block content %}
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ data.hero.eyebrow }}</p>
+    <h1>{{ data.hero.h1 }}</h1>
+    <p class="lead">{{ data.hero.lead }}</p>
+  </div>
+</section>
+
+<section class="band" aria-label="{{ data.hero.h1 }}">
+  <div class="wrap prose">
+    {% for entry in data.entries %}
+    <article class="change" aria-labelledby="change-{{ loop.index }}-h">
+      <h2 id="change-{{ loop.index }}-h"><time datetime="{{ entry.date }}">{{ entry.date_human }}</time>: {{ entry.h }}</h2>
+      <p>{{ entry.p }}</p>
+      <p class="note">{{ labels.changelog_evidence }}: {{ entry.evidence }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+{% endblock %}
