@@ -10,6 +10,23 @@
   </div>
 </section>
 
+<section id="apps" class="band band-alt" aria-labelledby="apps-h">
+  <div class="wrap">
+    <h2 id="apps-h">{{ data.apps.heading }}</h2>
+    <ul class="apps">
+      {% for app in data.apps.available %}
+      <li class="app">
+        <h3 id="app-{{ loop.index }}-h">{{ app.name }}</h3>
+        <p>{{ app.line }}</p>
+        <p class="app-details">{{ app.details }}</p>
+        <p><a class="button" href="{{ app.store_url }}" aria-describedby="app-{{ loop.index }}-h">{{ app.store_label }}</a></p>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="apps-note">{{ data.apps.in_development }}</p>
+  </div>
+</section>
+
 <section id="what-we-do" class="band" aria-labelledby="what-we-do-h">
   <div class="wrap prose">
     <h2 id="what-we-do-h">{{ data.what_we_do.heading }}</h2>

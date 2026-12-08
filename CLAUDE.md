@@ -21,9 +21,13 @@ public, it is deployed, and it must never be able to reach into `exam-factory` o
    contain structure, never copy. This is what makes the future per-exam pages a data
    problem rather than a rewrite.
 4. **BiDaFa Ltd does not claim the RiverMap apps.** The exam apps authored in
-   `exam-factory` ship under a different developer account and a different brand. Until
-   BiDaFa self-publishes its own app, the site says its first apps are in development, and
-   it names no product. Do not "improve" the copy by borrowing that catalogue's credibility.
+   `exam-factory` ship under a different developer account and a different brand. The site
+   names an app only when its App Store **seller** is BiDaFa Ltd, checked against Apple's
+   public lookup (`https://itunes.apple.com/lookup?id=<id>`, field `sellerName`) before the
+   name goes on the page, with the check recorded in that app's `_source` in `home.apps`.
+   The first, Part 107 Drone Test, passed that check on 2026-12-08 (seller BiDaFa Ltd,
+   released 2026-12-01). Apps still in development stay unnamed, undated and unpromised.
+   Do not "improve" the copy by borrowing that catalogue's credibility.
 5. **The legal footer is a legal requirement, not decoration.** A UK limited company must
    disclose its registered name, company number, place of registration and registered
    office. Those values come from the Companies House public register and must match it
@@ -42,10 +46,16 @@ the same way the legal footer is.
 
 Three things about them are decisions, not accidents:
 
-1. **They describe apps that do not exist yet, and they say so.** Each carries a status
-   note stating that no BiDaFa app has been released and that the app sections apply from
-   the day the first one ships. Iron rules 1 and 4 do not get suspended because a store
-   form wants a policy. Delete those notes in the same change that ships a real app.
+1. **They describe the apps as they really behave, checked against an app's source.** Until
+   2026-12-08 each carried a status note saying no BiDaFa app had been released; those
+   notes came out in the change that put Part 107 Drone Test on the home page. The same
+   change checked every app claim on both pages against that app's source and corrected two
+   that were wrong: the restore button is labelled "Restore a previous purchase" (in
+   Settings and on the Unlock everything screen), and the app shows NO question id, so a
+   wrong-question report asks for the question's wording and its Source line instead.
+   **When an app's on-screen words change, the support steps that quote them change too.**
+   The privacy policy's `effective_on` did not move with the note's removal, because no
+   term changed; the reason is recorded in the privacy block's `_comment`.
 2. **The support page publishes no target reply time.** Bijan chose this on 2026-09-09,
    having been offered 5, 2 and 1 working day: a stated deadline he cannot always keep
    would be exactly the unevidenceable claim iron rule 1 exists to stop. Do not add one
