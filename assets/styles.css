@@ -120,7 +120,9 @@ a:focus-visible, .button:focus-visible {
 .nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.25rem;
+  /* Small row gap: on a phone the four items wrap onto two lines, and a full-size gap
+     between those lines reads as two separate menus. */
+  gap: 0.35rem 1.25rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -192,6 +194,28 @@ h3 {
   margin: 0 0 1.75rem;
   color: var(--ink-soft);
 }
+
+/* Apps. One card per released app; the min() keeps a single card from overflowing a
+   phone narrower than the column minimum. */
+
+.apps {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  gap: 1.4rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+.app {
+  padding: 1.35rem;
+  border: 1px solid var(--rule);
+  border-radius: 11px;
+  background: var(--bg);
+}
+.app p { margin: 0 0 0.9rem; }
+.app p:last-child { margin-bottom: 0; }
+.app-details { color: var(--ink-soft); font-size: 0.95rem; }
+.apps-note { max-width: 68ch; margin: 0; color: var(--ink-soft); }
 
 /* Principles */
 
