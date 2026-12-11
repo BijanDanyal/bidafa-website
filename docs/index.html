@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>BiDaFa Ltd | Practice apps for licensing and certification exams</title>
-<meta name="description" content="BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA remote pilot knowledge test, is on the App Store.">
+<meta name="description" content="BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA Part 107 remote pilot knowledge test, is on the App Store. Free, sourced reference pages for the exams themselves.">
 <link rel="canonical" href="https://bidafaapp.com/">
 <meta name="robots" content="index, follow">
 
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="BiDaFa">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="BiDaFa Ltd | Practice apps for licensing and certification exams">
-<meta property="og:description" content="BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA remote pilot knowledge test, is on the App Store.">
+<meta property="og:description" content="BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA Part 107 remote pilot knowledge test, is on the App Store. Free, sourced reference pages for the exams themselves.">
 <meta property="og:url" content="https://bidafaapp.com/">
 <meta name="twitter:card" content="summary">
 
@@ -25,31 +25,90 @@
 
 <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "BiDaFa",
-  "legalName": "BIDAFA LTD",
-  "url": "https://bidafaapp.com/",
-  "email": "BiDaFa@bidafaapp.com",
-  "foundingDate": "2026-08-08",
-  "description": "BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA remote pilot knowledge test, is on the App Store.",
-  "identifier": {
-    "@type": "PropertyValue",
-    "name": "Companies House company number",
-    "value": "17388837"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "82 Hallam Grange Rise",
-    "addressLocality": "Sheffield",
-    "postalCode": "S10 4BG",
-    "addressCountry": "GB"
-  },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "customer support",
-    "email": "BiDaFa@bidafaapp.com",
-    "areaServed": "GB"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bidafaapp.com/#organization",
+      "name": "BiDaFa",
+      "legalName": "BIDAFA LTD",
+      "url": "https://bidafaapp.com/",
+      "email": "BiDaFa@bidafaapp.com",
+      "foundingDate": "2026-08-08",
+      "description": "BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA Part 107 remote pilot knowledge test, is on the App Store. Free, sourced reference pages for the exams themselves.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "Companies House company number",
+        "value": "17388837"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "82 Hallam Grange Rise",
+        "addressLocality": "Sheffield",
+        "postalCode": "S10 4BG",
+        "addressCountry": "GB"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "BiDaFa@bidafaapp.com",
+        "areaServed": "GB"
+      },
+      "sameAs": [
+        "https://find-and-update.company-information.service.gov.uk/company/17388837",
+        "https://apps.apple.com/us/developer/bidafa-ltd/id6816318161"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bidafaapp.com/#website",
+      "url": "https://bidafaapp.com/",
+      "name": "BiDaFa",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://bidafaapp.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bidafaapp.com/#page",
+      "url": "https://bidafaapp.com/",
+      "name": "BiDaFa Ltd | Practice apps for licensing and certification exams",
+      "headline": "BiDaFa Ltd | Practice apps for licensing and certification exams",
+      "description": "BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA Part 107 remote pilot knowledge test, is on the App Store. Free, sourced reference pages for the exams themselves.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@id": "https://bidafaapp.com/#website"
+      },
+      "publisher": {
+        "@id": "https://bidafaapp.com/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://bidafaapp.com/#app-part-107-drone-test",
+      "name": "Part 107 Drone Test",
+      "description": "Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the exam you must pass for an FAA remote pilot certificate with a small UAS rating.",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationalApplication",
+      "datePublished": "2026-12-01",
+      "installUrl": "https://apps.apple.com/us/app/part-107-drone-test/id6816318159",
+      "sameAs": [
+        "https://apps.apple.com/us/app/part-107-drone-test/id6816318159"
+      ],
+      "publisher": {
+        "@id": "https://bidafaapp.com/#organization"
+      },
+      "author": {
+        "@id": "https://bidafaapp.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://apps.apple.com/us/app/part-107-drone-test/id6816318159"
+      }
+    }
+  ]
 }</script>
 </head>
 
@@ -64,9 +123,10 @@
     </a>
     <nav aria-label="Primary">
       <ul class="nav">
-        <li><a href="/#apps">Our apps</a></li>
-        <li><a href="/#what-we-do">What we do</a></li>
-        <li><a href="/#how-we-build">How we build</a></li>
+        <li><a href="/#apps">Our app</a></li>
+        <li><a href="/exams/faa-part-107/">Part 107 exam</a></li>
+        <li><a href="/how-we-write-questions/">How we write questions</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -92,10 +152,25 @@
         <h3 id="app-1-h">Part 107 Drone Test</h3>
         <p>Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the exam you must pass for an FAA remote pilot certificate with a small UAS rating.</p>
         <p class="app-details">For iPhone and iPad. Free to download: part of the app is free to use, and a single in-app purchase unlocks the rest. Works offline, with no account and no subscription.</p>
+        <p class="app-details">2,082 practice questions and 900 flashcards across the five areas of the test, a timed 60 question mock scored at the 70 percent pass mark, and an explanation on every answer with the rule or handbook passage it comes from.</p>
         <p><a class="button" href="https://apps.apple.com/us/app/part-107-drone-test/id6816318159" aria-describedby="app-1-h">View on the App Store</a></p>
+        <p><a href="/exams/faa-part-107/">The exam it covers, with every figure sourced</a></p>
       </li>
     </ul>
     <p class="apps-note">More apps are in development, each for one licensing exam in one jurisdiction.</p>
+  </div>
+</section>
+
+<section id="exams" class="band" aria-labelledby="exams-h">
+  <div class="wrap">
+    <h2 id="exams-h">Exam reference pages</h2>
+    <p class="section-intro">Free reference pages for the exams themselves, with every figure cited to the regulator and dated.</p>
+    <ul class="exam-list">
+      <li>
+        <h3><a href="/exams/faa-part-107/">FAA Part 107 exam (Unmanned Aircraft General - Small, UAG)</a></h3>
+        <p>60 questions, 2 hours, 70 percent to pass. Topic weightings from the FAA Airman Certification Standards, the operating limits from 14 CFR 107.51, and five worked sample questions.</p>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -104,6 +179,7 @@
     <h2 id="what-we-do-h">What we do</h2>
     <p>Occupational licensing exams decide whether someone is allowed to do their job. They are set from published statutes, regulations and official training manuals, they are often sat once or twice a year, and failing one can cost a person a season of work.</p>
     <p>The study material for them is frequently poor. BiDaFa Ltd exists to build the practice apps those candidates actually need: accurate, specific to one jurisdiction and one exam, and derived from the official source rather than from a general purpose question bank.</p>
+    <p>We publish the exam reference pages free, and we publish the method we use to write questions, because a claim about accuracy that cannot be checked is worth nothing.</p>
   </div>
 </section>
 
@@ -153,6 +229,8 @@
       <ul>
         <li><a href="/privacy/">Privacy policy</a></li>
         <li><a href="/support/">Support</a></li>
+        <li><a href="/how-we-write-questions/">How we write questions</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
       </ul>
     </nav>
     <p class="legal">BiDaFa Ltd is a company registered in England and Wales, company number 17388837. Registered office: 82 Hallam Grange Rise, Sheffield, England, S10 4BG.</p>

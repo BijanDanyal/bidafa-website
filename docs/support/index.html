@@ -25,31 +25,83 @@
 
 <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "BiDaFa",
-  "legalName": "BIDAFA LTD",
-  "url": "https://bidafaapp.com/",
-  "email": "BiDaFa@bidafaapp.com",
-  "foundingDate": "2026-08-08",
-  "description": "BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA remote pilot knowledge test, is on the App Store.",
-  "identifier": {
-    "@type": "PropertyValue",
-    "name": "Companies House company number",
-    "value": "17388837"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "82 Hallam Grange Rise",
-    "addressLocality": "Sheffield",
-    "postalCode": "S10 4BG",
-    "addressCountry": "GB"
-  },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "customer support",
-    "email": "BiDaFa@bidafaapp.com",
-    "areaServed": "GB"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bidafaapp.com/#organization",
+      "name": "BiDaFa",
+      "legalName": "BIDAFA LTD",
+      "url": "https://bidafaapp.com/",
+      "email": "BiDaFa@bidafaapp.com",
+      "foundingDate": "2026-08-08",
+      "description": "BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA Part 107 remote pilot knowledge test, is on the App Store. Free, sourced reference pages for the exams themselves.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "Companies House company number",
+        "value": "17388837"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "82 Hallam Grange Rise",
+        "addressLocality": "Sheffield",
+        "postalCode": "S10 4BG",
+        "addressCountry": "GB"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "BiDaFa@bidafaapp.com",
+        "areaServed": "GB"
+      },
+      "sameAs": [
+        "https://find-and-update.company-information.service.gov.uk/company/17388837",
+        "https://apps.apple.com/us/developer/bidafa-ltd/id6816318161"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bidafaapp.com/#website",
+      "url": "https://bidafaapp.com/",
+      "name": "BiDaFa",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://bidafaapp.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bidafaapp.com/support/#page",
+      "url": "https://bidafaapp.com/support/",
+      "name": "Support | BiDaFa Ltd",
+      "headline": "Support | BiDaFa Ltd",
+      "description": "Support for BiDaFa Ltd apps: how to restore a purchase on a new device, how to report a question you believe is wrong, and how to reach a person. Everything is handled by email at BiDaFa@bidafaapp.com.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@id": "https://bidafaapp.com/#website"
+      },
+      "publisher": {
+        "@id": "https://bidafaapp.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://bidafaapp.com/support/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://bidafaapp.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Support",
+          "item": "https://bidafaapp.com/support/"
+        }
+      ]
+    }
+  ]
 }</script>
 </head>
 
@@ -64,9 +116,10 @@
     </a>
     <nav aria-label="Primary">
       <ul class="nav">
-        <li><a href="/#apps">Our apps</a></li>
-        <li><a href="/#what-we-do">What we do</a></li>
-        <li><a href="/#how-we-build">How we build</a></li>
+        <li><a href="/#apps">Our app</a></li>
+        <li><a href="/exams/faa-part-107/">Part 107 exam</a></li>
+        <li><a href="/how-we-write-questions/">How we write questions</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -129,6 +182,7 @@
 
 
     <p>We check the report against the source document the question was written from. If it is wrong we correct it at the source, the correction goes out in the next update, and we write back to tell you what changed.</p>
+    <p>How the questions are written and checked in the first place is described on the page How we write questions, at bidafaapp.com/how-we-write-questions.</p>
   </div>
 </section>
 <section class="band " aria-labelledby="s4-h">
@@ -175,6 +229,8 @@
       <ul>
         <li><a href="/privacy/">Privacy policy</a></li>
         <li><a href="/support/">Support</a></li>
+        <li><a href="/how-we-write-questions/">How we write questions</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
       </ul>
     </nav>
     <p class="legal">BiDaFa Ltd is a company registered in England and Wales, company number 17388837. Registered office: 82 Hallam Grange Rise, Sheffield, England, S10 4BG.</p>

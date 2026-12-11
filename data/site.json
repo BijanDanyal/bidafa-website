@@ -21,6 +21,40 @@
     }
   },
 
+  "entity": {
+    "_comment": "sameAs is how an assistant resolves the website, the legal company and its store account into ONE entity instead of three unrelated strings. Every URL here must be a profile that genuinely exists and that we control or that is a public record about us. The App Store developer page is Apple's artistViewUrl for seller BiDaFa Ltd (artistId 6816318161), from the public lookup of id 6816318159 on 2026-12-11, without its tracking parameter; it returned HTTP 200 that day.",
+    "same_as": [
+      "https://find-and-update.company-information.service.gov.uk/company/17388837",
+      "https://apps.apple.com/us/developer/bidafa-ltd/id6816318161"
+    ]
+  },
+
+  "products": [
+    {
+      "_comment": "THE ONE PLACE a product's name is written. Everywhere else in data/ writes {product:part-107-drone-test}, and build.py fails the build if the name is spelled out anywhere else, so a store rename is a one-field edit and the site can never disagree with the store. Iron rule 4: a product goes in this list only when Apple's public lookup returns BiDaFa Ltd as its seller; gate_products refuses any other seller.",
+      "id": "part-107-drone-test",
+      "name": "Part 107 Drone Test",
+      "seller": "BiDaFa Ltd",
+      "seller_checked_on": "2026-12-11",
+      "store_id": "6816318159",
+      "store_url": "https://apps.apple.com/us/app/part-107-drone-test/id6816318159",
+      "released_on": "2026-12-01",
+      "released_on_human": "1 December 2026",
+      "exam_page": "/exams/faa-part-107/",
+      "operating_system": "iOS",
+      "platforms": "iPhone and iPad",
+      "application_category": "EducationalApplication",
+      "offer_price": "0",
+      "offer_currency": "USD",
+      "question_count": "2,082",
+      "flashcard_count": "900",
+      "line": "Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the exam you must pass for an FAA remote pilot certificate with a small UAS rating.",
+      "details": "For iPhone and iPad. Free to download: part of the app is free to use, and a single in-app purchase unlocks the rest. Works offline, with no account and no subscription.",
+      "contents": "2,082 practice questions and 900 flashcards across the five areas of the test, a timed 60 question mock scored at the 70 percent pass mark, and an explanation on every answer with the rule or handbook passage it comes from.",
+      "_source": "Apple public lookup https://itunes.apple.com/lookup?id=6816318159 (country us and gb), re-checked 2026-12-11: trackName Part 107 Drone Test, sellerName BiDaFa Ltd, artistName BiDaFa Ltd, version 1.0.0, releaseDate 2026-12-01, formattedPrice Free, primaryGenreName Education, userRatingCount 0. 'line' is the first sentence of the app's own App Store description, verbatim. 'details' restates the listing's own words ('Offline. No account, no login, no subscription. One purchase') and its review notes ('Part of the content is free. Everything else unlocks with the one-off in-app purchase'), from exam-app exams/us-drone-107/store/listing.json. 'contents' restates the listing description's own bullet list. The counts are the HONEST counts: exam-factory packs/drone-uas-remote-pilot-certificate-united-states/questions.json holds 2,082 questions and flashcards.json 900 on 2026-12-11, none carries top_up, and the pack's NOTES.md states every count is the honest count. offer_price 0 USD is the download price in the US storefront (formattedPrice Free); the in-app purchase is described in prose only, because its price is not in the lookup and was not checked. store_url is Apple's trackViewUrl without its tracking parameter and returned HTTP 200 on 2026-12-11. Deliberately NOT stated anywhere: that every question has been independently reviewed. The factory's content check read a sample, not every item (exam-factory queue note codex-full-check-measure, 2026-12-08), and the site describes the method only as far as it is in force."
+    }
+  ],
+
   "contact": {
     "email": "BiDaFa@bidafaapp.com",
     "email_confirmed": true,
@@ -32,14 +66,69 @@
     "locale": "en_GB",
     "lang": "en-GB",
     "seo_title": "BiDaFa Ltd | Practice apps for licensing and certification exams",
-    "seo_description": "BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA remote pilot knowledge test, is on the App Store.",
+    "seo_description": "BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, {product:part-107-drone-test}, for the FAA Part 107 remote pilot knowledge test, is on the App Store. Free, sourced reference pages for the exams themselves.",
     "og_site_name": "BiDaFa"
   },
 
+  "labels": {
+    "_comment": "Shared structural labels. They live here rather than in the templates because iron rule 3 says a template carries structure and never copy, and because a per-exam file should not have to repeat a column heading.",
+    "quick_answer": "In one sentence",
+    "exam_facts_heading": "Exam facts",
+    "checked_on_prefix": "Every figure on this page was checked against the source named beside it on",
+    "col_item": "Item",
+    "col_value": "Value",
+    "col_source": "Source",
+    "col_limit": "Limit",
+    "col_rule": "Rule",
+    "col_area": "Area of operation",
+    "col_weight": "Share of the test",
+    "col_detail": "What it covers",
+    "also_known_as": "Also known as",
+    "col_grants": "Certificate granted",
+    "col_governed_by": "Governed by",
+    "methodology_link_label": "How we write and check these questions",
+    "contact_heading": "Contact",
+    "sample_answer": "Correct answer",
+    "sample_explanation": "Why",
+    "sample_source": "Source",
+    "sources_heading": "Sources for this page",
+    "disclaimer_heading": "Independence and disclaimer",
+    "exam_meta_heading": "At a glance",
+    "app_heading": "Our app for this exam",
+    "app_contents_heading": "What is in it",
+    "app_released_prefix": "On the App Store since",
+    "app_store_label": "View on the App Store",
+    "changelog_evidence": "Evidence"
+  },
+
+  "crawlers": {
+    "_comment": "robots.txt is generated from this list. Named agents are listed explicitly because the vendors document them separately: OpenAI documents OAI-SearchBot as governing whether pages can appear in ChatGPT search and GPTBot as governing training use, controlled independently. Every token, its spelling and its purpose were re-read from the vendor's own page on the date in checked_on, and gate_crawlers refuses an agent with no documentation URL. Training crawlers are allowed on purpose: an assistant that answers without searching can only name what it was trained on, so blocking training is a decision to stay out of those answers. Removing an agent is a decision to become invisible to that assistant, so do not prune this list casually. Bing's current crawler help page did not render to a fetcher on 2026-12-11, so bingbot is sourced to Bing's own webmaster blog.",
+    "agents": [
+      { "agent": "OAI-SearchBot", "note": "OpenAI. Search: decides whether pages can be shown in ChatGPT search answers.", "doc": "https://developers.openai.com/api/docs/bots", "checked_on": "2026-12-11" },
+      { "agent": "ChatGPT-User", "note": "OpenAI. Fetches a page when a ChatGPT user's request causes it to visit.", "doc": "https://developers.openai.com/api/docs/bots", "checked_on": "2026-12-11" },
+      { "agent": "GPTBot", "note": "OpenAI. Content that may be used to train OpenAI foundation models.", "doc": "https://developers.openai.com/api/docs/bots", "checked_on": "2026-12-11" },
+      { "agent": "Claude-SearchBot", "note": "Anthropic. Search: improves search result quality for Claude users.", "doc": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler", "checked_on": "2026-12-11" },
+      { "agent": "Claude-User", "note": "Anthropic. Fetches a page on behalf of a Claude user.", "doc": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler", "checked_on": "2026-12-11" },
+      { "agent": "ClaudeBot", "note": "Anthropic. Content that could contribute to model training.", "doc": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler", "checked_on": "2026-12-11" },
+      { "agent": "PerplexityBot", "note": "Perplexity. Search indexing; Perplexity states it is not used for model training.", "doc": "https://docs.perplexity.ai/guides/bots", "checked_on": "2026-12-11" },
+      { "agent": "Perplexity-User", "note": "Perplexity. Fetches a page on behalf of a Perplexity user.", "doc": "https://docs.perplexity.ai/guides/bots", "checked_on": "2026-12-11" },
+      { "agent": "Googlebot", "note": "Google. Search indexing.", "doc": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers", "checked_on": "2026-12-11" },
+      { "agent": "Google-Extended", "note": "Google. A control token, not a separate crawler, documented beside Google's common crawlers.", "doc": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers", "checked_on": "2026-12-11" },
+      { "agent": "Applebot", "note": "Apple. Search for Siri, Spotlight and Safari; Apple states it may also help train Apple models.", "doc": "https://support.apple.com/en-us/119829", "checked_on": "2026-12-11" },
+      { "agent": "Applebot-Extended", "note": "Apple. A training control token; Apple states it does not crawl.", "doc": "https://support.apple.com/en-us/119829", "checked_on": "2026-12-11" },
+      { "agent": "bingbot", "note": "Microsoft. Bing search indexing.", "doc": "https://blogs.bing.com/webmaster/May-2012/To-crawl-or-not-to-crawl,-that-is-BingBot-s-questi/", "checked_on": "2026-12-11" },
+      { "agent": "DuckAssistBot", "note": "DuckDuckGo. Fetches pages for AI assisted answers; DuckDuckGo states it is not used for training.", "doc": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot", "checked_on": "2026-12-11" },
+      { "agent": "Meta-WebIndexer", "note": "Meta. Improves AI search result quality.", "doc": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers", "checked_on": "2026-12-11" },
+      { "agent": "Meta-ExternalAgent", "note": "Meta. Content for uses such as training AI models.", "doc": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers", "checked_on": "2026-12-11" },
+      { "agent": "*", "note": "Everything else." }
+    ]
+  },
+
   "nav": [
-    { "label": "Our apps", "href": "/#apps" },
-    { "label": "What we do", "href": "/#what-we-do" },
-    { "label": "How we build", "href": "/#how-we-build" },
+    { "label": "Our app", "href": "/#apps" },
+    { "label": "Part 107 exam", "href": "/exams/faa-part-107/" },
+    { "label": "How we write questions", "href": "/how-we-write-questions/" },
+    { "label": "Changelog", "href": "/changelog/" },
     { "label": "Contact", "href": "/#contact" }
   ],
 
@@ -48,30 +137,34 @@
       "eyebrow": "Software company registered in England",
       "h1": "Study apps for the exams that qualify people to work",
       "lead": "BiDaFa Ltd builds practice and revision apps for occupational licensing and certification exams: the tests people sit before they can work as a notary, a security guard, a tradesperson or a licensed operator.",
-      "status": "Our first app, Part 107 Drone Test, is on the App Store. More are in development."
+      "status": "Our first app, {product:part-107-drone-test}, is on the App Store. More are in development."
     },
 
     "apps": {
-      "_comment": "Name only an app whose App Store SELLER is BiDaFa Ltd, checked against Apple's public lookup before it goes on the page (iron rule 4). Every value below is taken from Apple or from the app's own store listing, never written fresh. No bank-size figure appears here on purpose: the honest-count rule governs any number, and a number is not needed to say what the app is. Apps still in development are described only in general terms, with no names, no dates and no promises.",
+      "_comment": "Every app shown here comes from the top-level products list, which holds the seller check iron rule 4 requires and the only copy of each app's name. Apps still in development are described only in general terms, with no names, no dates and no promises.",
       "heading": "Our apps",
-      "available": [
-        {
-          "name": "Part 107 Drone Test",
-          "line": "Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the exam you must pass for an FAA remote pilot certificate with a small UAS rating.",
-          "details": "For iPhone and iPad. Free to download: part of the app is free to use, and a single in-app purchase unlocks the rest. Works offline, with no account and no subscription.",
-          "store_label": "View on the App Store",
-          "store_url": "https://apps.apple.com/us/app/part-107-drone-test/id6816318159",
-          "_source": "Apple public lookup https://itunes.apple.com/lookup?id=6816318159 (country us and gb), checked 2026-12-08: trackName Part 107 Drone Test, sellerName BiDaFa Ltd, version 1.0.0, released 2026-12-01, price Free, features iosUniversal with iPhone and iPad in supportedDevices. 'line' is the first sentence of the app's own App Store description, verbatim. 'details' restates the listing's own words ('Offline. No account, no login, no subscription. One purchase') and its review notes ('Part of the content is free. Everything else unlocks with the one-off in-app purchase'), from exam-app exams/us-drone-107/store/listing.json. store_url is Apple's trackViewUrl without its tracking parameter, and returned HTTP 200."
-        }
-      ],
+      "exam_page_label": "The exam it covers, with every figure sourced",
       "in_development": "More apps are in development, each for one licensing exam in one jurisdiction."
+    },
+
+    "exams": {
+      "heading": "Exam reference pages",
+      "intro": "Free reference pages for the exams themselves, with every figure cited to the regulator and dated.",
+      "entries": [
+        {
+          "label": "FAA Part 107 exam (Unmanned Aircraft General - Small, UAG)",
+          "href": "/exams/faa-part-107/",
+          "summary": "60 questions, 2 hours, 70 percent to pass. Topic weightings from the FAA Airman Certification Standards, the operating limits from 14 CFR 107.51, and five worked sample questions."
+        }
+      ]
     },
 
     "what_we_do": {
       "heading": "What we do",
       "paragraphs": [
         "Occupational licensing exams decide whether someone is allowed to do their job. They are set from published statutes, regulations and official training manuals, they are often sat once or twice a year, and failing one can cost a person a season of work.",
-        "The study material for them is frequently poor. BiDaFa Ltd exists to build the practice apps those candidates actually need: accurate, specific to one jurisdiction and one exam, and derived from the official source rather than from a general purpose question bank."
+        "The study material for them is frequently poor. BiDaFa Ltd exists to build the practice apps those candidates actually need: accurate, specific to one jurisdiction and one exam, and derived from the official source rather than from a general purpose question bank.",
+        "We publish the exam reference pages free, and we publish the method we use to write questions, because a claim about accuracy that cannot be checked is worth nothing."
       ]
     },
 
@@ -232,7 +325,8 @@
           "Tell us what you believe is wrong, and the rule or source you think it conflicts with if you know it."
         ],
         "after": [
-          "We check the report against the source document the question was written from. If it is wrong we correct it at the source, the correction goes out in the next update, and we write back to tell you what changed."
+          "We check the report against the source document the question was written from. If it is wrong we correct it at the source, the correction goes out in the next update, and we write back to tell you what changed.",
+          "How the questions are written and checked in the first place is described on the page How we write questions, at bidafaapp.com/how-we-write-questions."
         ]
       },
       {
@@ -255,13 +349,136 @@
     "contact_line": "Support, corrections and anything else go to this address."
   },
 
+  "methodology": {
+    "_comment": "Describes the method ONLY as far as it is in force on checked_on. Deliberately absent: any claim that every question has been individually reviewed for correctness. On 2026-12-08 the exam factory measured that its content check read a sample of the drone pack, not every item (queue note codex-full-check-measure). Do not add such a claim until a full check has run and the desk has said so. What IS claimed below was measured: every item is original (pack NOTES.md, TYPE B), every item cites a source passage and all 637 passages resolve, structure and duplicate checks ran over every item, and the exam facts were checked against the saved FAA sources.",
+    "seo_title": "How BiDaFa writes and checks exam questions | BiDaFa Ltd",
+    "seo_description": "How BiDaFa Ltd writes the practice questions in its apps: which documents each question is written from, how each question records the rule it comes from, what is checked on every question and what is not, how counts are stated, and how to report an error.",
+    "checked_on": "2026-12-11",
+    "checked_on_human": "11 December 2026",
+    "checked_label": "This description was last checked against how we actually work on",
+    "hero": {
+      "eyebrow": "Editorial method",
+      "h1": "How we write and check exam questions",
+      "lead": "This page describes how the questions in our apps are written and checked, so that a claim about accuracy can be checked rather than taken on trust. It describes the process as it runs today, including where the checks stop."
+    },
+    "sections": [
+      {
+        "h": "Every question is written from a named source document",
+        "paragraphs": [
+          "For each exam we identify the documents the exam itself is set from: the regulation, the awarding body's published standards, and the official study guide where one exists. {product:part-107-drone-test} is written from 14 CFR part 107, 14 CFR part 89, the FAA Remote Pilot Study Guide FAA-G-8082-22 and the Remote Pilot Airman Certification Standards FAA-S-ACS-10B.",
+          "The FAA does not publish an answer key for its sample questions, so every question and flashcard in {product:part-107-drone-test} is original, written from those documents rather than copied from a question pool. Questions are not collected from candidates, not scraped from other question banks, and not recalled from a real sitting. We do not publish or sell real exam questions, and we would not, because doing so breaches the awarding body's terms and teaches recall rather than understanding."
+        ]
+      },
+      {
+        "h": "Each question records the passage it came from",
+        "paragraphs": [
+          "A question is stored with a reference to the specific section it was written from, for example 14 CFR 107.51(b), together with the text of that passage. The app shows the reference as a Source line under each explanation, so a candidate who doubts an answer can go and read the rule.",
+          "This is also what makes maintenance possible. When a source document changes, the questions attached to the changed section can be found directly instead of by rereading the whole bank."
+        ]
+      },
+      {
+        "h": "What is checked on every question, and what is not",
+        "paragraphs": [
+          "Before an app is released, automated checks run over every question and flashcard in it: that each item is complete and correctly formed, that the passage it cites exists in our saved copy of the source document, and that it does not duplicate another item. The exam facts the app states, such as the number of questions on the real test, the time allowed and the pass mark, are checked against the FAA's own documents.",
+          "Those checks prove that every question is built and cited correctly. They do not on their own prove that every answer is right. That is why each answer names the rule it can be checked against, and why a report of a wrong answer takes priority over everything else we do."
+        ]
+      },
+      {
+        "h": "Figures on this site are sourced and dated",
+        "paragraphs": [
+          "Any number this site states as fact, a fee, a pass mark, a question count, a time limit, carries the source that states it and the date it was last checked. Where the regulator publishes a figure as approximate, we repeat it as approximate rather than rounding it into something that looks more precise than it is.",
+          "A figure we cannot source does not go on the page at all. That rule is enforced by the build: the site will not compile if a published exam figure is not tied to a listed source, or if a check date is in the future."
+        ]
+      },
+      {
+        "h": "Counts are stated honestly",
+        "paragraphs": [
+          "{product:part-107-drone-test} has 2,082 practice questions and 900 flashcards. Those are honest counts: each one is an original item written for this exam, and none is filler added to make the bank look bigger.",
+          "We publish no download numbers, user numbers, ratings, testimonials or pass rates on this site, because we have none we could evidence. An app's App Store ratings, once it has any, are Apple's to show on its App Store page."
+        ]
+      },
+      {
+        "h": "How to report an error",
+        "paragraphs": [
+          "If you find a mistake on a reference page or in a question, email the address below with the page or the question's wording and its Source line. Reports about a factual error take priority over everything else we are doing.",
+          "A correction is made to the source data. On this site the page is rebuilt and its check date moves to the date of the correction; in an app the correction goes out in the next update. Changes to this site are listed on the changelog page."
+        ]
+      },
+      {
+        "h": "What we do not do",
+        "paragraphs": [
+          "We do not describe ourselves as approved, endorsed or affiliated by any regulator or awarding body, because we are not. We do not claim to be the best, the most accurate or the most up to date, because those are not statements anyone can check.",
+          "We do not publish reviews, ratings or testimonials of our own writing anywhere on this site."
+        ]
+      }
+    ],
+    "contact_line": "Corrections and questions about this method go to the address below."
+  },
+
+  "changelog": {
+    "_comment": "A real changelog: every entry is a dated event with the evidence a reader can check, newest first. gate_changelog refuses a future date, a date out of order or an entry with no evidence. The top entry describes the change that publishes it: if that change merges on a later day, move its date to the merge day before merging.",
+    "seo_title": "Changelog | BiDaFa Ltd",
+    "seo_description": "What has changed on bidafaapp.com and in BiDaFa Ltd's apps, with dates and the evidence for each change.",
+    "hero": {
+      "eyebrow": "Changes",
+      "h1": "Changelog",
+      "lead": "What has changed on this site and in our apps, newest first. Each entry gives the evidence for it. The site is built from a public repository, so every earlier version of every page can be compared against this one."
+    },
+    "entries": [
+      {
+        "date": "2026-12-11",
+        "date_human": "11 December 2026",
+        "h": "Exam reference page, method page and changelog published",
+        "p": "Published a reference page for the FAA Part 107 exam, a page describing how our questions are written and checked, and this changelog. Every figure on the exam page was re-checked against the FAA's documents and 14 CFR part 107 that day, including the FAA Airman Knowledge Testing Matrix revised 25 September 2026. The site now names the crawlers of AI assistants and search engines in robots.txt, each checked against its vendor's documentation.",
+        "evidence": "Public repository BijanDanyal/bidafa-website on GitHub; the sources listed on the exam page."
+      },
+      {
+        "date": "2026-12-08",
+        "date_human": "8 December 2026",
+        "h": "The site names our first app",
+        "p": "The home page now names {product:part-107-drone-test} and links to it on the App Store, after checking that Apple lists BiDaFa Ltd as its seller. The privacy and support pages were checked against the app's source and their notes saying no app had been released were removed.",
+        "evidence": "Public repository BijanDanyal/bidafa-website, pull request 3, merged 8 December 2026."
+      },
+      {
+        "date": "2026-12-01",
+        "date_human": "1 December 2026",
+        "h": "{product:part-107-drone-test} released on the App Store",
+        "p": "Our first app, for the FAA Part 107 remote pilot knowledge test, was released on the App Store for iPhone and iPad, version 1.0.0.",
+        "evidence": "Apple's public record of the app, App Store id 6816318159, which gives a release date of 1 December 2026 and BiDaFa Ltd as seller."
+      },
+      {
+        "date": "2026-09-26",
+        "date_human": "26 September 2026",
+        "h": "Privacy policy and support pages published",
+        "p": "Published the privacy policy and the support page that every App Store listing must link to. The privacy policy has been in force from 9 September 2026.",
+        "evidence": "Public repository BijanDanyal/bidafa-website, pull request 2, merged 26 September 2026."
+      },
+      {
+        "date": "2026-08-15",
+        "date_human": "15 August 2026",
+        "h": "Website first published",
+        "p": "First version of bidafaapp.com, describing the company and the exams it builds apps for.",
+        "evidence": "Public repository BijanDanyal/bidafa-website, commit history of 15 August 2026."
+      },
+      {
+        "date": "2026-08-08",
+        "date_human": "8 August 2026",
+        "h": "BiDaFa Ltd incorporated",
+        "p": "BiDaFa Ltd was incorporated in England and Wales, company number 17388837.",
+        "evidence": "Companies House public register, company 17388837."
+      }
+    ]
+  },
+
   "footer": {
     "legal": "BiDaFa Ltd is a company registered in England and Wales, company number 17388837. Registered office: 82 Hallam Grange Rise, Sheffield, England, S10 4BG.",
     "copyright_holder": "BiDaFa Ltd",
     "_links_comment": "Rendered as the footer nav on every page. Apple requires a link to a privacy policy and to support from the store listing, and gate_local_refs proves both of these resolve in the built output before the site can ship.",
     "links": [
       { "label": "Privacy policy", "href": "/privacy/" },
-      { "label": "Support", "href": "/support/" }
+      { "label": "Support", "href": "/support/" },
+      { "label": "How we write questions", "href": "/how-we-write-questions/" },
+      { "label": "Changelog", "href": "/changelog/" }
     ]
   }
 }
