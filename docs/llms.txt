@@ -2,7 +2,7 @@
 
 > BiDaFa Ltd builds practice apps for licensing and certification exams. Our first, Part 107 Drone Test, for the FAA Part 107 remote pilot knowledge test, is on the App Store. Free, sourced reference pages for the exams themselves.
 
-> Part 107 Drone Test: Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the exam you must pass for an FAA remote pilot certificate with a small UAS rating. App Store: https://apps.apple.com/us/app/part-107-drone-test/id6816318159
+> Part 107 Drone Test: Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the FAA test an applicant passes for a remote pilot certificate with a small UAS rating. App Store: https://apps.apple.com/us/app/part-107-drone-test/id6816318159
 
 ## Pages
 

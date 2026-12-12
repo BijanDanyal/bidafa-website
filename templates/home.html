@@ -16,7 +16,7 @@
     <ul class="apps">
       {% for app in products %}
       <li class="app">
-        <h3 id="app-{{ loop.index }}-h">{{ app.name }}</h3>
+        <h3 id="app-{{ loop.index }}-h">{{ app.display_name }}</h3>
         <p>{{ app.line }}</p>
         <p class="app-details">{{ app.details }}</p>
         <p class="app-details">{{ app.contents }}</p>
