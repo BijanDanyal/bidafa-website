@@ -72,6 +72,13 @@ SELF_DATED_FIELDS = ("effective_on", "checked_on")
 # assistant can only accumulate evidence about a name that is spelled identically everywhere.
 PRODUCT_TOKEN = re.compile(r"\{product:([a-z0-9-]+)\}")
 
+# {product_by:<id>} is the same name followed by labels.product_by ("by BiDaFa Ltd"), for the
+# first mention of an app on a page. Another store app's name begins with ours, and the brand
+# beside the name is what lets an assistant tell the two apart. It is derived, never typed:
+# when the store name itself carries the company brand (the planned rename does), the suffix
+# switches itself off, so the site never says the brand twice and never needs a second edit.
+PRODUCT_BY_TOKEN = re.compile(r"\{product_by:([a-z0-9-]+)\}")
+
 # Where the sitemap's lastmod dates live. Each page's date moves only when the rendered page
 # actually changed, which is the only honest meaning lastmod can have. The previous build
 # stamped every page with the build date on every build: a freshness signal with nothing
@@ -158,6 +165,18 @@ def products_by_id(cfg: dict) -> dict:
     return {p["id"]: p for p in cfg.get("products", []) if "id" in p}
 
 
+def add_display_names(cfg: dict) -> None:
+    """Give every product a derived display_name: its store name, plus labels.product_by
+    unless the store name already carries the company brand. Never stored in data/."""
+    suffix = cfg.get("labels", {}).get("product_by", "").strip()
+    if not suffix:
+        raise BuildError("labels.product_by is missing or empty: it is the text written after an app's name on first mention")
+    brand = cfg["company"]["brand"].lower()
+    for product in cfg.get("products", []):
+        name = product["name"]
+        product["display_name"] = name if brand in name.lower() else f"{name} {suffix}"
+
+
 def gate_products(cfg: dict) -> list[str]:
     """Iron rule 4 made mechanical: name an app only if its App Store seller is us.
 
@@ -238,7 +257,7 @@ def gate_product_name(cfg: dict, raw_pages: list[dict]) -> list[str]:
                         f"{where} {path} spells out the product name '{name}'. Write "
                         f"{{product:{pid}}} instead, so the name lives in one field"
                     )
-            for token in PRODUCT_TOKEN.findall(value):
+            for token in PRODUCT_TOKEN.findall(value) + PRODUCT_BY_TOKEN.findall(value):
                 if token not in products:
                     problems.append(f"{where} {path} refers to unknown product '{token}'")
     return problems
@@ -247,6 +266,7 @@ def gate_product_name(cfg: dict, raw_pages: list[dict]) -> list[str]:
 def substitute_products(node, products: dict):
     """Replace every {product:<id>} with that product's name. Returns a new structure."""
     if isinstance(node, str):
+        node = PRODUCT_BY_TOKEN.sub(lambda m: products[m.group(1)]["display_name"], node)
         return PRODUCT_TOKEN.sub(lambda m: products[m.group(1)]["name"], node)
     if isinstance(node, dict):
         return {k: substitute_products(v, products) for k, v in node.items()}
@@ -970,6 +990,7 @@ def main() -> int:
         name_problems = gate_product_name(cfg, raw_pages)
         if name_problems:
             raise BuildError("product name check failed:\n  " + "\n  ".join(name_problems))
+        add_display_names(cfg)
         cfg = substitute_products(cfg, products_by_id(cfg))
         product_names = {p["name"] for p in cfg.get("products", [])}
 

@@ -155,7 +155,7 @@
 {% for app in products if app.exam_page == page.url_path %}
 <section id="app" class="band" aria-labelledby="app-h">
   <div class="wrap prose">
-    <h2 id="app-h">{{ labels.app_heading }}: {{ app.name }}</h2>
+    <h2 id="app-h">{{ labels.app_heading }}: {{ app.display_name }}</h2>
     <p>{{ app.line }}</p>
     <p>{{ app.details }}</p>
     <h3>{{ labels.app_contents_heading }}</h3>

@@ -121,6 +121,11 @@ true when nobody is watching:
   (the naming rule is being settled with Bijan), and the research found that one exact
   name used identically on the store and the site is what lets evidence accumulate. A
   rename is therefore one edit, made the day the store name changes and not before.
+  The FIRST mention of an app on a page uses `{product_by:<id>}`, which renders the name
+  plus `labels.product_by` ("by BiDaFa Ltd"), and the app headings use the same derived
+  `display_name`. Reason (2026-12-12, both second opinions): another store app's name
+  begins with ours. The suffix switches itself off when the store name carries the brand,
+  so the planned rename needs no second edit. Schema `name` stays the bare store string.
 - **Dates are evidence, so none is cosmetic.** `sitemap.xml`'s `lastmod` comes from
   `data/lastmod.json`, which moves a page's date only when its rendered HTML changes (it
   used to stamp every page with the build date on every build). The changelog's entries

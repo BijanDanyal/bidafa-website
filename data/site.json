@@ -35,7 +35,7 @@
       "id": "part-107-drone-test",
       "name": "Part 107 Drone Test",
       "seller": "BiDaFa Ltd",
-      "seller_checked_on": "2026-12-11",
+      "seller_checked_on": "2026-12-12",
       "store_id": "6816318159",
       "store_url": "https://apps.apple.com/us/app/part-107-drone-test/id6816318159",
       "released_on": "2026-12-01",
@@ -48,10 +48,10 @@
       "offer_currency": "USD",
       "question_count": "2,082",
       "flashcard_count": "900",
-      "line": "Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the exam you must pass for an FAA remote pilot certificate with a small UAS rating.",
-      "details": "For iPhone and iPad. Free to download: part of the app is free to use, and a single in-app purchase unlocks the rest. Works offline, with no account and no subscription.",
+      "line": "Practice for the Unmanned Aircraft General, Small (UAG) knowledge test, the FAA test an applicant passes for a remote pilot certificate with a small UAS rating.",
+      "details": "For iPhone and iPad. Free to download, and without buying anything you can use a fixed sample of 40 practice questions and 40 flashcards from across the topics, and one short timed mock test. A single one-off in-app purchase, Unlock everything, unlocks the rest; on 12 December 2026 the US App Store listed it at 19.99 US dollars. Works offline, with no account and no subscription.",
       "contents": "2,082 practice questions and 900 flashcards across the five areas of the test, a timed 60 question mock scored at the 70 percent pass mark, and an explanation on every answer with the rule or handbook passage it comes from.",
-      "_source": "Apple public lookup https://itunes.apple.com/lookup?id=6816318159 (country us and gb), re-checked 2026-12-11: trackName Part 107 Drone Test, sellerName BiDaFa Ltd, artistName BiDaFa Ltd, version 1.0.0, releaseDate 2026-12-01, formattedPrice Free, primaryGenreName Education, userRatingCount 0. 'line' is the first sentence of the app's own App Store description, verbatim. 'details' restates the listing's own words ('Offline. No account, no login, no subscription. One purchase') and its review notes ('Part of the content is free. Everything else unlocks with the one-off in-app purchase'), from exam-app exams/us-drone-107/store/listing.json. 'contents' restates the listing description's own bullet list. The counts are the HONEST counts: exam-factory packs/drone-uas-remote-pilot-certificate-united-states/questions.json holds 2,082 questions and flashcards.json 900 on 2026-12-11, none carries top_up, and the pack's NOTES.md states every count is the honest count. offer_price 0 USD is the download price in the US storefront (formattedPrice Free); the in-app purchase is described in prose only, because its price is not in the lookup and was not checked. store_url is Apple's trackViewUrl without its tracking parameter and returned HTTP 200 on 2026-12-11. Deliberately NOT stated anywhere: that every question has been independently reviewed. The factory's content check read a sample, not every item (exam-factory queue note codex-full-check-measure, 2026-12-08), and the site describes the method only as far as it is in force."
+      "_source": "Apple public lookup https://itunes.apple.com/lookup?id=6816318159 (country us and gb), re-checked 2026-12-11 and again 2026-12-12 (country us): trackName Part 107 Drone Test, sellerName BiDaFa Ltd, artistName BiDaFa Ltd, version 1.0.0, releaseDate 2026-12-01, formattedPrice Free, primaryGenreName Education, userRatingCount 0. 'line' WAS the first sentence of the app's App Store description verbatim; on 2026-12-12 it was reworded because that sentence says 'the exam you must pass', and 14 CFR 107.63(a)(2) gives part 61 pilot certificate holders a training route instead (eCFR, read 2026-12-12). The store description still carries the old sentence: that is exam-app's to change. 'details': the listing's own words ('Offline. No account, no login, no subscription. One purchase'); the free part read in exam-app source on 2026-12-12 (src/domain/sampling.ts freeSampleSize returns 40 for a bank of 1,000 or more and is used for questions and flashcards alike, a fixed sample stratified across topics; src/data/access.ts canStartMock gives a user who has not bought one mini mock and never the full mock; sampling.ts is unchanged from the September submission commit 8449c97 to HEAD 4f7429f, so 40 holds for whichever build is live; the mini mock's size is deliberately not stated); the price from the US App Store page on 2026-12-12, In-App Purchases 'Unlock everything $19.99'. A price can change in App Store Connect without this site knowing, so the sentence carries its date. 'contents' restates the listing description's own bullet list. The counts are the HONEST counts: exam-factory packs/drone-uas-remote-pilot-certificate-united-states/questions.json holds 2,082 questions and flashcards.json 900 on 2026-12-11, none carries top_up, and the pack's NOTES.md states every count is the honest count. offer_price 0 USD is the download price in the US storefront (formattedPrice Free); the in-app purchase and its dated price are in prose only, because the price is not in the lookup. store_url is Apple's trackViewUrl without its tracking parameter and returned HTTP 200 on 2026-12-11. Deliberately NOT stated anywhere: that every question has been independently reviewed. The factory's content check read a sample, not every item (exam-factory queue note codex-full-check-measure, 2026-12-08), and the site describes the method only as far as it is in force."
     }
   ],
 
@@ -98,6 +98,7 @@
     "app_contents_heading": "What is in it",
     "app_released_prefix": "On the App Store since",
     "app_store_label": "View on the App Store",
+    "product_by": "by BiDaFa Ltd",
     "changelog_evidence": "Evidence"
   },
 
@@ -137,7 +138,7 @@
       "eyebrow": "Software company registered in England",
       "h1": "Study apps for the exams that qualify people to work",
       "lead": "BiDaFa Ltd builds practice and revision apps for occupational licensing and certification exams: the tests people sit before they can work as a notary, a security guard, a tradesperson or a licensed operator.",
-      "status": "Our first app, {product:part-107-drone-test}, is on the App Store. More are in development."
+      "status": "Our first app, {product_by:part-107-drone-test}, is on the App Store. More are in development."
     },
 
     "apps": {
@@ -154,7 +155,7 @@
         {
           "label": "FAA Part 107 exam (Unmanned Aircraft General - Small, UAG)",
           "href": "/exams/faa-part-107/",
-          "summary": "60 questions, 2 hours, 70 percent to pass. Topic weightings from the FAA Airman Certification Standards, the operating limits from 14 CFR 107.51, and five worked sample questions."
+          "summary": "60 scored questions, 2 hours, 70 percent to pass. Topic weightings from the FAA Airman Certification Standards, the operating limits from 14 CFR 107.51, and five worked sample questions."
         }
       ]
     },
@@ -350,11 +351,11 @@
   },
 
   "methodology": {
-    "_comment": "Describes the method ONLY as far as it is in force on checked_on. Deliberately absent: any claim that every question has been individually reviewed for correctness. On 2026-12-08 the exam factory measured that its content check read a sample of the drone pack, not every item (queue note codex-full-check-measure). Do not add such a claim until a full check has run and the desk has said so. What IS claimed below was measured: every item is original (pack NOTES.md, TYPE B), every item cites a source passage and all 637 passages resolve, structure and duplicate checks ran over every item, and the exam facts were checked against the saved FAA sources.",
+    "_comment": "Describes the method ONLY as far as it is in force on checked_on. Deliberately absent: any claim that every question has been individually reviewed for correctness. On 2026-12-08 the exam factory measured that its content check read a sample of the drone pack, not every item (queue note codex-full-check-measure). Do not add such a claim until a full check has run and the desk has said so. What IS claimed below was measured: every item is original (pack NOTES.md, TYPE B), every item cites a source passage and all 637 passages resolve, structure and duplicate checks ran over every item, and the exam facts were checked against the saved FAA sources. On 2026-12-12 the sentence that said the checks 'prove that every question is built and cited correctly' was replaced by what they actually establish: an automated check confirms a cited passage EXISTS, not that it supports the answer (a point made by an outside second opinion and checked against the factory measurement above).",
     "seo_title": "How BiDaFa writes and checks exam questions | BiDaFa Ltd",
     "seo_description": "How BiDaFa Ltd writes the practice questions in its apps: which documents each question is written from, how each question records the rule it comes from, what is checked on every question and what is not, how counts are stated, and how to report an error.",
-    "checked_on": "2026-12-11",
-    "checked_on_human": "11 December 2026",
+    "checked_on": "2026-12-12",
+    "checked_on_human": "12 December 2026",
     "checked_label": "This description was last checked against how we actually work on",
     "hero": {
       "eyebrow": "Editorial method",
@@ -365,7 +366,7 @@
       {
         "h": "Every question is written from a named source document",
         "paragraphs": [
-          "For each exam we identify the documents the exam itself is set from: the regulation, the awarding body's published standards, and the official study guide where one exists. {product:part-107-drone-test} is written from 14 CFR part 107, 14 CFR part 89, the FAA Remote Pilot Study Guide FAA-G-8082-22 and the Remote Pilot Airman Certification Standards FAA-S-ACS-10B.",
+          "For each exam we identify the documents the exam itself is set from: the regulation, the awarding body's published standards, and the official study guide where one exists. {product_by:part-107-drone-test} is written from 14 CFR part 107, 14 CFR part 89, the FAA Remote Pilot Study Guide FAA-G-8082-22 and the Remote Pilot Airman Certification Standards FAA-S-ACS-10B.",
           "The FAA does not publish an answer key for its sample questions, so every question and flashcard in {product:part-107-drone-test} is original, written from those documents rather than copied from a question pool. Questions are not collected from candidates, not scraped from other question banks, and not recalled from a real sitting. We do not publish or sell real exam questions, and we would not, because doing so breaches the awarding body's terms and teaches recall rather than understanding."
         ]
       },
@@ -380,7 +381,7 @@
         "h": "What is checked on every question, and what is not",
         "paragraphs": [
           "Before an app is released, automated checks run over every question and flashcard in it: that each item is complete and correctly formed, that the passage it cites exists in our saved copy of the source document, and that it does not duplicate another item. The exam facts the app states, such as the number of questions on the real test, the time allowed and the pass mark, are checked against the FAA's own documents.",
-          "Those checks prove that every question is built and cited correctly. They do not on their own prove that every answer is right. That is why each answer names the rule it can be checked against, and why a report of a wrong answer takes priority over everything else we do."
+          "Those checks confirm that every item is complete, that it does not duplicate another item, and that the passage it cites exists in our saved copy of the source. They do not confirm that the passage supports the answer the question marks as correct: that is a judgment about meaning, and an automated check does not make it. That is why each answer names the rule it can be checked against, and why a report of a wrong answer takes priority over everything else we do."
         ]
       },
       {
@@ -425,6 +426,13 @@
       "lead": "What has changed on this site and in our apps, newest first. Each entry gives the evidence for it. The site is built from a public repository, so every earlier version of every page can be compared against this one."
     },
     "entries": [
+      {
+        "date": "2026-12-12",
+        "date_human": "12 December 2026",
+        "h": "Exam page and method page corrected, app section made specific",
+        "p": "The exam page now says the test has 60 scored questions and may include unscored validation questions, names the training route that 14 CFR 107.63(a)(2) gives holders of a part 61 pilot certificate, and records the FAA's change from 27 October 2026 to chart images inside the questions. Three statements about the exam that no source supported were removed. One of the five sample questions is now taken word for word from {product:part-107-drone-test}. The method page now says exactly what the automated checks confirm and what they do not, instead of saying they prove every question correct. The app section says what is free and what the one-off purchase costs. Every figure on the exam page was re-checked against its source that day.",
+        "evidence": "Public repository BijanDanyal/bidafa-website, pull request 5; the FAA Airman Knowledge Testing Matrix revised 25 September 2026, section Validation Questions; 14 CFR 107.63 on the eCFR; the FAA Airman Testing Community Advisory, April 2026 Edition, page 5."
+      },
       {
         "date": "2026-12-11",
         "date_human": "11 December 2026",

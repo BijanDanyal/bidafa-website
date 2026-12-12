@@ -1,11 +1,11 @@
 {
   "_comment": "One exam, one file. Adding another exam means copying this file, changing the values, and appending one entry to data/pages.json. No template change and no build.py change. See EXAM-PAGE-INTERFACE.md for the field contract and the gates that enforce it.",
   "id": "faa-part-107",
-  "_checked_comment": "Every figure re-read in its source on 2026-12-11: the FAA Airman Knowledge Testing Matrix revised 9/25/26 (UAG row: 60 questions, age 14, 2.0 hours, passing score 70; no endorsement; 14-day retest wait), FAA-S-ACS-10B (topic percentages; objective multiple-choice with a single correct response; it does NOT state a number of options, so the page no longer claims one), the FAA cost FAQ (approximately $175), and 14 CFR 107.3, 107.21, 107.41, 107.51, 107.61, 107.65 and 107.71 from the eCFR as of 2026-12-09. The five samples were re-checked against FAA-G-8082-22 and the eCFR the same day.",
-  "checked_on": "2026-12-11",
-  "checked_on_human": "11 December 2026",
-  "seo_title": "FAA Part 107 exam (UAG): 60 questions, 70% to pass, 2 hours | BiDaFa",
-  "seo_description": "Reference page for the FAA Part 107 knowledge test, officially Unmanned Aircraft General - Small (UAG). 60 questions, 2 hours, 70% to pass, about 175 US dollars. Topic weightings, the operating limits that decide the paper, five worked sample questions, each figure cited to the FAA or the eCFR. Published by BiDaFa Ltd, maker of the {product:part-107-drone-test} app.",
+  "_checked_comment": "Every figure re-read in its source on 2026-12-12: the FAA Airman Knowledge Testing Matrix revised 9/25/26 (UAG row: 60 questions, age 14, 2.0 hours, passing score 70; no endorsement; 14-day retest wait; and its Validation Questions section: any test may include validation questions, they are NOT scored, the listed number of questions does NOT include them, the allotted time DOES include the time to answer them), FAA-S-ACS-10B (topic percentages; objective multiple-choice with a single correct response; it does NOT state a number of options, so the page claims none), the FAA cost FAQ (approximately $175), the FAA Airman Testing Community Advisory, April 2026 Edition, page 5 (from October 27, 2026 the UAG test features questions with images not included in the test supplements), and 14 CFR 107.3, 107.21, 107.51, 107.61, 107.63, 107.65, 107.71, 107.74, 107.27 and 91.17 from the eCFR as of 2026-12-09. 107.63(a)(2) and 107.74 are the training route for part 61 pilot certificate holders, which is why the summary no longer says every applicant must pass the test. The samples were re-checked against FAA-G-8082-22 and the eCFR the same day. Removed on 2026-12-12 as unsourced: 'a disproportionate share of the calculation questions', 'a standard exam question' and 'candidates frequently get wrong'. Change history: queue note website-second-opinions.md (2026-12-12).",
+  "checked_on": "2026-12-12",
+  "checked_on_human": "12 December 2026",
+  "seo_title": "FAA Part 107 exam (UAG): 60 scored questions, 70% to pass, 2 hours | BiDaFa",
+  "seo_description": "Reference page for the FAA Part 107 knowledge test, officially Unmanned Aircraft General - Small (UAG). 60 scored questions, 2 hours, 70% to pass, about 175 US dollars. Topic weightings, the operating limits in 14 CFR 107.51, five worked sample questions, each figure cited to the FAA or the eCFR. Published by BiDaFa Ltd, maker of the {product:part-107-drone-test} app.",
   "exam": {
     "name": "FAA Part 107 exam",
     "official_name": "Unmanned Aircraft General - Small",
@@ -22,7 +22,7 @@
     "grants": "Remote Pilot Certificate with a small UAS rating",
     "governed_by": "14 CFR part 107"
   },
-  "summary": "The FAA Part 107 exam, officially the Unmanned Aircraft General - Small (UAG) knowledge test, is the written test a person in the United States must pass to be issued an FAA Remote Pilot Certificate with a small UAS rating, which is the certificate required to fly a drone weighing less than 55 pounds for work or business.",
+  "summary": "The FAA Part 107 exam, officially the Unmanned Aircraft General - Small (UAG) knowledge test, is the written test an applicant in the United States passes to be issued an FAA Remote Pilot Certificate with a small UAS rating, which is the certificate required to fly a drone weighing less than 55 pounds for work or business. The one alternative is for a holder of a part 61 pilot certificate, other than a student pilot certificate, who meets the flight review requirement of 14 CFR 61.56: that person may instead complete an FAA initial training course, under 14 CFR 107.63(a)(2).",
   "sources": [
     {
       "id": "matrix",
@@ -58,6 +58,13 @@
       "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf",
       "note": "The FAA's own study guide for this test. Cited on the sample questions drawn from it.",
       "short": "FAA-G-8082-22"
+    },
+    {
+      "id": "atca",
+      "label": "FAA Airman Testing Community Advisory, April 2026 Edition",
+      "url": "https://www.faa.gov/training_testing/testing/April_2026_Edition.pdf",
+      "note": "The FAA testing office's advisory. Page 5 announces that from 27 October 2026 the UAG test features questions with images not included in the test supplements.",
+      "short": "FAA Airman Testing Community Advisory, April 2026"
     }
   ],
   "stats": [
@@ -72,8 +79,13 @@
       "source": "matrix"
     },
     {
-      "label": "Number of questions",
+      "label": "Number of scored questions",
       "value": "60",
+      "source": "matrix"
+    },
+    {
+      "label": "Unscored validation questions",
+      "value": "The test may also include validation questions, which are not scored and are not counted in the 60",
       "source": "matrix"
     },
     {
@@ -82,8 +94,13 @@
       "source": "acs"
     },
     {
+      "label": "Chart images",
+      "value": "From 27 October 2026, questions on the UAG test include images that are not in the printed testing supplement",
+      "source": "atca"
+    },
+    {
       "label": "Time allowed",
-      "value": "2.0 hours",
+      "value": "2.0 hours, including the time to answer any validation questions",
       "source": "matrix"
     },
     {
@@ -92,7 +109,7 @@
       "source": "matrix"
     },
     {
-      "label": "Questions needed to pass (70 percent of 60)",
+      "label": "Scored questions needed to pass (70 percent of 60)",
       "value": "42 of 60",
       "source": "matrix"
     },
@@ -130,6 +147,11 @@
       "label": "Knowledge recency requirement",
       "value": "Within the previous 24 calendar months",
       "source": "cfr107"
+    },
+    {
+      "label": "Alternative for certificated pilots",
+      "value": "A part 61 pilot certificate holder, other than a student pilot, who meets the 14 CFR 61.56 flight review requirement may complete an FAA initial training course instead of this test",
+      "source": "cfr107"
     }
   ],
   "stats_note": "Every figure above is taken from the source named beside it and was checked on the date shown at the top of this page. Where the FAA states a figure as approximate, this page says so rather than rounding it into a precise-looking number.",
@@ -164,7 +186,7 @@
     }
   ],
   "limits_heading": "The operating limits the test is built around",
-  "limits_intro": "These figures come from a single regulation, 14 CFR 107.51, plus the definition of a small unmanned aircraft in 14 CFR 107.3. They account for a disproportionate share of the calculation questions on the paper. The text of each rule is quoted at the eCFR link in the sources list.",
+  "limits_intro": "These figures come from a single regulation, 14 CFR 107.51, plus the definition of a small unmanned aircraft in 14 CFR 107.3. The text of each rule is quoted at the eCFR link in the sources list.",
   "limits": [
     {
       "limit": "Maximum groundspeed",
@@ -202,8 +224,8 @@
       "rule": "14 CFR 107.3"
     }
   ],
-  "samples_heading": "Five questions in the format of the real test, with the rule each one comes from",
-  "samples_intro": "These are free and are published in full here, answers and explanations included. Each one names the regulation or FAA handbook section it is drawn from, so the answer can be checked against the source rather than taken on trust. One question is given from each of the five areas of operation. They were written for this page and are not taken from any app.",
+  "samples_heading": "Five sample questions, with the rule each one comes from",
+  "samples_intro": "These are free and are published in full here, answers and explanations included. Each one names the regulation or FAA handbook section it is drawn from, so the answer can be checked against the source rather than taken on trust. One question is given from each of the five areas of operation. The first four were written for this page and have three answer options. The fifth is taken word for word from {product:part-107-drone-test}, with its four answer options, its explanation and its Source line as the app shows them; the regulation behind it is 14 CFR 91.17(a), which 14 CFR 107.27 applies to remote pilots.",
   "samples": [
     {
       "area": "I. Regulations",
@@ -255,35 +277,40 @@
     },
     {
       "area": "V. Operations",
-      "question": "After deviating from a rule because of an in-flight emergency, when must the remote pilot report it?",
+      "question": "A pilot is still at .04 percent blood alcohol after 8 hours. What applies?",
       "options": [
-        "Only when the FAA asks for a report",
-        "Within ten days of the deviation, in writing",
-        "Immediately by radio to the nearest control tower"
+        "They may fly because the 8 hour period has passed",
+        "They cannot fly until the level falls below that amount",
+        "They may fly if a visual observer is on site with them",
+        "They may fly provided the flight stays under 30 minutes"
       ],
-      "answer": "Only when the FAA asks for a report",
-      "explanation": "An emergency permits a deviation from the rules of part 107 to the extent needed to meet it. A written report is then required only if the FAA requests one, which candidates frequently get wrong by assuming an automatic filing deadline.",
-      "source_ref": "14 CFR 107.21(b)"
+      "answer": "They cannot fly until the level falls below that amount",
+      "explanation": "A pilot with a blood alcohol level of .04 percent or greater after 8 hours cannot fly until the blood alcohol falls below that amount.",
+      "source_ref": "FAA-G-8082-22 Chapter 9: Physiological Factors, Intoxication and the 8 Hour Rule"
     }
   ],
-  "mistakes_heading": "Where candidates lose marks",
+  "mistakes_heading": "Points that are easy to get wrong",
   "mistakes": [
-    "Treating 400 feet as an absolute ceiling. It is not: 14 CFR 107.51(b) lifts it near a structure, and the arithmetic that follows is a standard exam question.",
+    "Treating 400 feet as an absolute ceiling. It is not: within a 400 foot radius of a structure, 14 CFR 107.51(b) allows flight up to 400 feet above the structure's immediate uppermost limit.",
     "Studying regulations hardest. Operations is the largest area at 35 to 45 percent of the test, and regulations is 15 to 25 percent, so the weighting rewards the opposite priority.",
     "Confusing the two ages. A person may sit the test at 14 but cannot hold the certificate until 16.",
     "Assuming the certificate lapses. It does not expire on a fixed date, but the privileges cannot be exercised unless the knowledge recency requirement has been met within the previous 24 calendar months.",
     "Reading cloud clearance as a single number. It is two: 500 feet below the cloud and 2,000 feet horizontally from it.",
-    "Learning answers rather than charts. Airspace and chart reading sit across two areas of operation and cannot be memorised from a question bank alone."
+    "Learning answers rather than charts. Airspace and chart reading sit across two areas of operation and cannot be memorised from a question bank alone, and from 27 October 2026 the test shows chart images inside the questions themselves."
   ],
   "faq_heading": "Common questions",
   "faq": [
     {
       "q": "How many questions are on the FAA Part 107 exam?",
-      "a": "60. The FAA Airman Knowledge Testing Matrix lists the UAG test as 60 questions with 2.0 hours allotted."
+      "a": "60 scored questions. The FAA Airman Knowledge Testing Matrix lists the UAG test as 60 questions with 2.0 hours allotted. The test may also include validation questions, which are not scored and are not counted in the 60; the 2.0 hours includes the time to answer them."
+    },
+    {
+      "q": "Do you have to pass the test to get a remote pilot certificate?",
+      "a": "Yes, with one exception. Under 14 CFR 107.63(a), the application must include evidence of passing the initial aeronautical knowledge test, or, for a holder of a part 61 pilot certificate other than a student pilot certificate who meets the flight review requirement of 14 CFR 61.56, a certificate of completion of an FAA initial training course covering the areas in 14 CFR 107.74."
     },
     {
       "q": "What score do you need to pass the Part 107 exam?",
-      "a": "70 percent, which is 42 of the 60 questions."
+      "a": "70 percent, which is 42 of the 60 scored questions."
     },
     {
       "q": "How much does the Part 107 test cost?",
@@ -307,7 +334,7 @@
     },
     {
       "q": "Does BiDaFa make an app for this exam?",
-      "a": "Yes. {product:part-107-drone-test} is on the App Store for iPhone and iPad, released on 1 December 2026. It is free to download: part of it is free to use, and a single in-app purchase unlocks the rest. It holds 2,082 practice questions and 900 flashcards written from the FAA documents listed on this page. It is not affiliated with or endorsed by the FAA."
+      "a": "Yes. {product_by:part-107-drone-test} is on the App Store for iPhone and iPad, released on 1 December 2026. It is free to download, and without buying anything you can use a fixed sample of 40 practice questions and 40 flashcards from across the topics, and one short timed mock test. A single one-off in-app purchase unlocks the rest. It holds 2,082 practice questions and 900 flashcards written from the FAA documents listed on this page. It is not affiliated with or endorsed by the FAA."
     }
   ],
   "publisher_note_heading": "Who publishes this page",
