@@ -37,7 +37,7 @@ The build fails, and writes no output, if any of these do not hold:
   Organization node carrying the identity fields, names no application that is not in the
   seller-checked `products` list, and carries no rating or review of any kind.
 - Every product has a recorded App Store seller check naming BiDaFa Ltd, and its name is
-  written in exactly one field (everything else uses `{product:<id>}`).
+  written in exactly one field (everything else uses `{product:<id>}`, or `{product_by:<id>}` for a first mention with the company beside it).
 - Every date the site states about itself (policy effective dates, exam check dates, the
   method page's check date, changelog entries, crawler check dates) is real and not in the
   future, and the changelog runs newest first with evidence on every entry.

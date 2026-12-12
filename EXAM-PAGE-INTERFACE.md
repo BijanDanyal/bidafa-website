@@ -91,7 +91,7 @@ says it. Those rules are yours to keep:
    Leave it out and say nothing.
 5. **No product claims beyond what the product entry evidences.** An app appears on an exam
    page only through `site.json products`, whose `exam_page` names the page, and only after
-   its seller check is recorded. Its name is written as `{product:<id>}`, never spelled out.
+   its seller check is recorded. Its name is written as `{product:<id>}`, never spelled out; use `{product_by:<id>}` (name plus "by BiDaFa Ltd") at its first mention on the page.
    Before that, the rule below applied in full, and it still applies to any app not in the
    list. No question counts for an unshipped app,
    no ratings, no download numbers, no testimonials. `build.py` blocks the markup forms of
