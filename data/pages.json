@@ -26,7 +26,7 @@
       "breadcrumb": "FAA Part 107 exam",
       "seo_title_key": "data.seo_title",
       "seo_description_key": "data.seo_description",
-      "llms_note": "Reference page for the FAA Part 107 knowledge test (UAG): question count, time limit, passing score, fee, topic weightings, operating limits, five worked sample questions, every figure cited to the FAA or the eCFR and dated, and the app BiDaFa publishes for it.",
+      "llms_note": "Reference page for the FAA Part 107 knowledge test (UAG): question count, time limit, passing score, fee, topic weightings, operating limits, five worked sample questions, every figure cited to its source and dated, and the app BiDaFa publishes for it.",
       "sitemap": { "changefreq": "monthly", "priority": "0.9" }
     },
     {
