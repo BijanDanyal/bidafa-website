@@ -1,11 +1,11 @@
 {
   "_comment": "One exam, one file. Adding another exam means copying this file, changing the values, and appending one entry to data/pages.json. No template change and no build.py change. See EXAM-PAGE-INTERFACE.md for the field contract and the gates that enforce it.",
   "id": "faa-part-107",
-  "_checked_comment": "Every figure re-read in its source on 2026-12-12: the FAA Airman Knowledge Testing Matrix revised 9/25/26 (UAG row: 60 questions, age 14, 2.0 hours, passing score 70; no endorsement; 14-day retest wait; and its Validation Questions section: any test may include validation questions, they are NOT scored, the listed number of questions does NOT include them, the allotted time DOES include the time to answer them), FAA-S-ACS-10B (topic percentages; objective multiple-choice with a single correct response; it does NOT state a number of options, so the page claims none), the FAA cost FAQ (approximately $175), the FAA Airman Testing Community Advisory, April 2026 Edition, page 5 (from October 27, 2026 the UAG test features questions with images not included in the test supplements), and 14 CFR 107.3, 107.21, 107.51, 107.61, 107.63, 107.65, 107.71, 107.74, 107.27 and 91.17 from the eCFR as of 2026-12-09. 107.63(a)(2) and 107.74 are the training route for part 61 pilot certificate holders, which is why the summary no longer says every applicant must pass the test. The samples were re-checked against FAA-G-8082-22 and the eCFR the same day. Removed on 2026-12-12 as unsourced: 'a disproportionate share of the calculation questions', 'a standard exam question' and 'candidates frequently get wrong'. Change history: queue note website-second-opinions.md (2026-12-12).",
-  "checked_on": "2026-12-12",
-  "checked_on_human": "12 December 2026",
+  "_checked_comment": "Every figure re-read in its source on 2026-12-23: the PSI UAG Applicant Information Bulletin effective 29 September 2025, page 4 (topic shares 48, 20, 5, 2 and 25 percent, set by an industry-wide job task analysis study completed in 2025), the FAA Airman Knowledge Testing Matrix revised 9/25/26 (UAG row: 60 questions, age 14, 2.0 hours, passing score 70; no endorsement; 14-day retest wait; and its Validation Questions section: any test may include validation questions, they are NOT scored, the listed number of questions does NOT include them, the allotted time DOES include the time to answer them), FAA-S-ACS-10B (the five areas of operation; objective multiple-choice with a single correct response; it does NOT state a number of options, so the page claims none), the FAA cost FAQ (approximately $175), the FAA Airman Testing Community Advisory, November 2026 Special Edition, page 6 (as of October 26, 2026 the UAG test began featuring image-based questions not included in the test supplements; the date for removing the supplements has not yet been set), and 14 CFR 107.3, 107.21, 107.51, 107.61, 107.63, 107.65, 107.71, 107.74, 107.27 and 91.17 from the eCFR as of 2026-12-21. On 2026-12-23 the topic shares changed from the ranges printed in FAA-S-ACS-10B to the PSI bulletin's, which have been in force since 29 September 2025, and the chart date changed from the April 2026 forecast (27 October) to the date the later advisories report (26 October). 107.63(a)(2) and 107.74 are the training route for part 61 pilot certificate holders, which is why the summary no longer says every applicant must pass the test. The samples were re-checked against FAA-G-8082-22 and the eCFR the same day. Removed on 2026-12-12 as unsourced: 'a disproportionate share of the calculation questions', 'a standard exam question' and 'candidates frequently get wrong'. Change history: queue notes website-second-opinions.md (2026-12-12) and website-drone-facts.md (2026-12-23).",
+  "checked_on": "2026-12-23",
+  "checked_on_human": "23 December 2026",
   "seo_title": "FAA Part 107 exam (UAG): 60 scored questions, 70% to pass, 2 hours | BiDaFa",
-  "seo_description": "Reference page for the FAA Part 107 knowledge test, officially Unmanned Aircraft General - Small (UAG). 60 scored questions, 2 hours, 70% to pass, about 175 US dollars. Topic weightings, the operating limits in 14 CFR 107.51, five worked sample questions, each figure cited to the FAA or the eCFR. Published by BiDaFa Ltd, maker of the {product:part-107-drone-test} app.",
+  "seo_description": "Reference page for the FAA Part 107 knowledge test, officially Unmanned Aircraft General - Small (UAG). 60 scored questions, 2 hours, 70% to pass, about 175 US dollars. Topic weightings, the operating limits in 14 CFR 107.51, five worked sample questions, each figure cited to its source. Published by BiDaFa Ltd, maker of the {product:part-107-drone-test} app.",
   "exam": {
     "name": "FAA Part 107 exam",
     "official_name": "Unmanned Aircraft General - Small",
@@ -35,8 +35,15 @@
       "id": "acs",
       "label": "Remote Pilot - Small Unmanned Aircraft Systems Airman Certification Standards, FAA-S-ACS-10B, April 2021",
       "url": "https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf",
-      "note": "Defines the five areas of operation, publishes the percentage of the test drawn from each, and describes the question format and the retest rule.",
+      "note": "Defines the five areas of operation and describes the question format and the retest rule.",
       "short": "FAA-S-ACS-10B"
+    },
+    {
+      "id": "psi",
+      "label": "PSI, Unmanned Aircraft General - Small (UAG) Applicant Information Bulletin, effective 29 September 2025",
+      "url": "https://media.psiexams.com/faa/UAG_Information_Bulletin.pdf",
+      "note": "Published by PSI, at whose FAA approved testing centres the UAG test is sat. Its test specifications give the percentage of items drawn from each area of operation, beside the matching area of FAA-S-ACS-10B, and say the percentages were set by an industry-wide job task analysis study completed in 2025.",
+      "short": "PSI UAG Applicant Information Bulletin"
     },
     {
       "id": "cfr107",
@@ -61,10 +68,10 @@
     },
     {
       "id": "atca",
-      "label": "FAA Airman Testing Community Advisory, April 2026 Edition",
-      "url": "https://www.faa.gov/training_testing/testing/April_2026_Edition.pdf",
-      "note": "The FAA testing office's advisory. Page 5 announces that from 27 October 2026 the UAG test features questions with images not included in the test supplements.",
-      "short": "FAA Airman Testing Community Advisory, April 2026"
+      "label": "FAA Airman Testing Community Advisory, November 2026 Special Edition",
+      "url": "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf",
+      "note": "The FAA testing office's advisory. Page 6 says that as of 26 October 2026 the UAG test began featuring image-based questions not included in the test supplements, and that the date for removing the supplements from test centres has not yet been set.",
+      "short": "FAA Airman Testing Community Advisory, November 2026"
     }
   ],
   "stats": [
@@ -95,7 +102,7 @@
     },
     {
       "label": "Chart images",
-      "value": "From 27 October 2026, questions on the UAG test include images that are not in the printed testing supplement",
+      "value": "Since 26 October 2026, questions on the UAG test include images that are not in the printed testing supplement, which test centres still provide: the FAA has not yet set a date for removing it",
       "source": "atca"
     },
     {
@@ -156,33 +163,33 @@
   ],
   "stats_note": "Every figure above is taken from the source named beside it and was checked on the date shown at the top of this page. Where the FAA states a figure as approximate, this page says so rather than rounding it into a precise-looking number.",
   "topics_heading": "What the test covers, and how much of it",
-  "topics_intro": "The FAA publishes the proportion of the test drawn from each area of operation in the Remote Pilot Airman Certification Standards, FAA-S-ACS-10B. These are the published ranges, not an estimate.",
-  "topics_source": "acs",
+  "topics_intro": "The test is sat at PSI's FAA approved testing centres, and PSI publishes the share of the test drawn from each area of operation in its Applicant Information Bulletin for the UAG test, effective 29 September 2025. The bulletin says the shares come from an industry-wide job task analysis completed in 2025. The five areas are those of FAA-S-ACS-10B. These are the published shares, not an estimate.",
+  "topics_source": "psi",
   "topics": [
     {
       "area": "I. Regulations",
-      "weight": "15 to 25 percent",
-      "detail": "Privileges, limitations and flight operation under part 107, including registration, remote pilot certification, waivers, and the rules on operating over people and at night."
+      "weight": "48 percent",
+      "detail": "The largest single area. Privileges, limitations and flight operation under part 107, including registration, remote pilot certification, waivers, and the rules on operating over people and at night."
     },
     {
       "area": "II. Airspace classification and operating requirements",
-      "weight": "15 to 25 percent",
+      "weight": "20 percent",
       "detail": "Airspace classes, chart reading, flight restrictions, and when an airspace authorisation is needed before flying."
     },
     {
       "area": "III. Weather",
-      "weight": "11 to 16 percent",
+      "weight": "5 percent",
       "detail": "Aviation weather sources, reading a METAR, and the effects of weather on small unmanned aircraft performance."
     },
     {
       "area": "IV. Loading and performance",
-      "weight": "7 to 11 percent",
+      "weight": "2 percent",
       "detail": "Weight and balance, the effect of density altitude, and how loading changes what the aircraft can safely do."
     },
     {
       "area": "V. Operations",
-      "weight": "35 to 45 percent",
-      "detail": "The largest single area. Radio procedures, airport operations, emergency procedures, crew resource management, physiology, aeronautical decision making and maintenance."
+      "weight": "25 percent",
+      "detail": "Radio procedures, airport operations, emergency procedures, crew resource management, physiology, aeronautical decision making and maintenance."
     }
   ],
   "limits_heading": "The operating limits the test is built around",
@@ -292,11 +299,11 @@
   "mistakes_heading": "Points that are easy to get wrong",
   "mistakes": [
     "Treating 400 feet as an absolute ceiling. It is not: within a 400 foot radius of a structure, 14 CFR 107.51(b) allows flight up to 400 feet above the structure's immediate uppermost limit.",
-    "Studying regulations hardest. Operations is the largest area at 35 to 45 percent of the test, and regulations is 15 to 25 percent, so the weighting rewards the opposite priority.",
+    "Treating regulations as a minor area. Since 29 September 2025 it is the largest area, at 48 percent of the test; operations is 25 percent, airspace 20, weather 5, and loading and performance 2.",
     "Confusing the two ages. A person may sit the test at 14 but cannot hold the certificate until 16.",
     "Assuming the certificate lapses. It does not expire on a fixed date, but the privileges cannot be exercised unless the knowledge recency requirement has been met within the previous 24 calendar months.",
     "Reading cloud clearance as a single number. It is two: 500 feet below the cloud and 2,000 feet horizontally from it.",
-    "Learning answers rather than charts. Airspace and chart reading sit across two areas of operation and cannot be memorised from a question bank alone, and from 27 October 2026 the test shows chart images inside the questions themselves."
+    "Learning answers rather than charts. Airspace and chart reading sit across two areas of operation and cannot be memorised from a question bank alone, and since 26 October 2026 the test shows chart images inside the questions themselves."
   ],
   "faq_heading": "Common questions",
   "faq": [
@@ -338,6 +345,6 @@
     }
   ],
   "publisher_note_heading": "Who publishes this page",
-  "publisher_note": "This page is published by BiDaFa Ltd, a software company registered in England and Wales, company number 17388837, which also publishes {product:part-107-drone-test}, a practice app for this exam. The figures on this page are about the exam, not the app, and each is taken from the FAA document or regulation named beside it. This page states no download or user numbers and carries no rating or review.",
-  "disclaimer": "BiDaFa Ltd is not affiliated with, endorsed by or approved by the Federal Aviation Administration, the United States Department of Transportation, PSI Services or any United States government agency. This page is independent reference material compiled from published federal sources. Always confirm current requirements with the FAA before booking a test."
+  "publisher_note": "This page is published by BiDaFa Ltd, a software company registered in England and Wales, company number 17388837, which also publishes {product:part-107-drone-test}, a practice app for this exam. The figures on this page are about the exam, not the app, and each is taken from the document or regulation named beside it. This page states no download or user numbers and carries no rating or review.",
+  "disclaimer": "BiDaFa Ltd is not affiliated with, endorsed by or approved by the Federal Aviation Administration, the United States Department of Transportation, PSI Services or any United States government agency. This page is independent reference material compiled from published federal sources and the applicant bulletin of PSI, at whose FAA approved testing centres the test is sat. Always confirm current requirements with the FAA before booking a test."
 }

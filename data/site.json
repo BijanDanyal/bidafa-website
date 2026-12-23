@@ -150,12 +150,12 @@
 
     "exams": {
       "heading": "Exam reference pages",
-      "intro": "Free reference pages for the exams themselves, with every figure cited to the regulator and dated.",
+      "intro": "Free reference pages for the exams themselves, with every figure cited to its source and dated.",
       "entries": [
         {
           "label": "FAA Part 107 exam (Unmanned Aircraft General - Small, UAG)",
           "href": "/exams/faa-part-107/",
-          "summary": "60 scored questions, 2 hours, 70 percent to pass. Topic weightings from the FAA Airman Certification Standards, the operating limits from 14 CFR 107.51, and five worked sample questions."
+          "summary": "60 scored questions, 2 hours, 70 percent to pass. Topic weightings from PSI's bulletin for the test, in force since 29 September 2025, the operating limits from 14 CFR 107.51, and five worked sample questions."
         }
       ]
     },
@@ -426,6 +426,13 @@
       "lead": "What has changed on this site and in our apps, newest first. Each entry gives the evidence for it. The site is built from a public repository, so every earlier version of every page can be compared against this one."
     },
     "entries": [
+      {
+        "date": "2026-12-23",
+        "date_human": "23 December 2026",
+        "h": "Exam page: topic shares from the test bulletin in force since 29 September 2025",
+        "p": "The exam page gave the topic shares printed in FAA-S-ACS-10B. It now gives the shares in PSI's Applicant Information Bulletin for the UAG test, in force since 29 September 2025: regulations 48 percent, airspace 20, weather 5, loading and performance 2, and operations 25. The page also advised against studying regulations hardest; that advice was wrong for the test in force and has been replaced. The date the test began to include images that are not in the printed supplement is corrected to 26 October 2026, and the page says the supplement is still provided. Every figure on the exam page was re-checked against its source that day.",
+        "evidence": "PSI, Unmanned Aircraft General - Small (UAG) Applicant Information Bulletin, effective 29 September 2025, page 4, https://media.psiexams.com/faa/UAG_Information_Bulletin.pdf; the FAA Airman Testing Community Advisory, November 2026 Special Edition, page 6, https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf; public repository BijanDanyal/bidafa-website."
+      },
       {
         "date": "2026-12-12",
         "date_human": "12 December 2026",
